@@ -1,5 +1,8 @@
 # A/B Testing Analysis: New Page vs Old Page
 
+Notebook Link: https://www.kaggle.com/code/surajtheanalyst/hypothesis-testing-a-b-testing-case-study
+Dataset Link: https://www.kaggle.com/datasets/zhangluyuan/ab-testing
+
 ## Project Overview
 This project analyzes whether a new website landing page improves conversion rate compared to the old page using:
 
@@ -79,14 +82,10 @@ The intervals overlap significantly.
 ## Step 4: Confidence Interval for Difference in Proportions
 
 ### Standard Error for Difference (Unpooled)
-\[
-SE_{diff} = \sqrt{\frac{\hat{p}_{new}(1-\hat{p}_{new})}{n_1} + \frac{\hat{p}_{old}(1-\hat{p}_{old})}{n_2}}
-\]
 
-### 95% CI for Difference
-\[
-(\hat{p}_{new} - \hat{p}_{old}) \pm 1.96 \cdot SE_{diff}
-\]
+SE_{diff} = sqrt{(SE_{new})^2 + (SE_{old})^2}
+
+p +- 1.96 * SE
 
 **Result**: **(-0.00382 , 0.00086)**
 
